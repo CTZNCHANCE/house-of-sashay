@@ -1,0 +1,247 @@
+/* ═══════════════════════════════════════════════════════
+   HOUSE OF SASHAY — Design System
+   Renaissance × Modern Pop × High Fashion Editorial
+   ═══════════════════════════════════════════════════════ */
+
+/* ─── Google Fonts Import ─── */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap');
+
+/* ─── Color Palette ─── */
+:root {
+    /* Dark Base — 60% of visual space */
+    --bg-pitch-black: #0A0A0A;
+    --bg-cathedral-plum: #4A1942;
+    --bg-brownstone-deep: #2D1B2E;
+
+    /* Warm Metals — 25% connective tissue */
+    --metal-altar-gold: #C8956C;
+    --metal-renaissance-ochre: #8B6914;
+    --metal-antiqued-brass: #B5A99A;
+
+    /* Electric Disruption — 10% surgical neon */
+    --electric-neon-pink: #FF1493;
+    --electric-neon-soft: #FF69B4;
+
+    /* Earth — 5% organic exhale */
+    --earth-sage: #7A9E7E;
+    --earth-warm-cream: #FDF6F0;
+
+    /* Neutral */
+    --text-celestial-white: #FFFFFF;
+
+    /* Derived */
+    --bg-card: rgba(45, 27, 46, 0.6);
+    --bg-card-hover: rgba(74, 25, 66, 0.4);
+    --border-gold: rgba(200, 149, 108, 0.3);
+    --border-gold-hover: rgba(200, 149, 108, 0.6);
+    --glow-candle: rgba(200, 149, 108, 0.15);
+    --glow-neon: rgba(255, 20, 147, 0.25);
+    --shadow-deep: rgba(0, 0, 0, 0.8);
+
+    /* ─── Typography ─── */
+    --font-hero: 'Playfair Display', Georgia, 'Times New Roman', serif;
+    --font-section: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+    --font-body: 'DM Sans', 'Helvetica Neue', Arial, sans-serif;
+    --font-mono: 'Space Mono', 'Courier New', monospace;
+
+    /* Type Scale — Dramatic editorial hierarchy */
+    --text-hero: clamp(72px, 12vw, 200px);
+    --text-room-title: clamp(48px, 8vw, 140px);
+    --text-h1: clamp(36px, 5vw, 72px);
+    --text-h2: clamp(28px, 3.5vw, 48px);
+    --text-h3: clamp(22px, 2.5vw, 32px);
+    --text-body: clamp(15px, 1.2vw, 18px);
+    --text-body-lg: clamp(17px, 1.4vw, 22px);
+    --text-small: clamp(12px, 1vw, 14px);
+    --text-tag: clamp(11px, 0.9vw, 13px);
+
+    /* Line Heights */
+    --lh-tight: 1.1;
+    --lh-heading: 1.2;
+    --lh-body: 1.7;
+    --lh-loose: 1.9;
+
+    /* Letter Spacing */
+    --ls-tight: -0.02em;
+    --ls-normal: 0;
+    --ls-wide: 0.05em;
+    --ls-ultra: 0.2em;
+
+    /* ─── Spacing (8px Grid) ─── */
+    --space-xs: 4px;
+    --space-sm: 8px;
+    --space-md: 16px;
+    --space-lg: 24px;
+    --space-xl: 32px;
+    --space-2xl: 48px;
+    --space-3xl: 64px;
+    --space-4xl: 96px;
+    --space-5xl: 128px;
+    --space-6xl: 192px;
+
+    /* ─── Layout ─── */
+    --nav-width: 80px;
+    --nav-width-expanded: 240px;
+    --content-max-width: 1400px;
+    --room-padding: clamp(24px, 5vw, 80px);
+
+    /* ─── Transitions ─── */
+    --ease-reveal: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    --ease-dramatic: cubic-bezier(0.77, 0, 0.175, 1);
+    --ease-bounce: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    --duration-fast: 0.2s;
+    --duration-normal: 0.4s;
+    --duration-slow: 0.8s;
+    --duration-reveal: 1.2s;
+    --duration-epic: 2.0s;
+
+    /* ─── Z-Index Scale ─── */
+    --z-background: -1;
+    --z-content: 1;
+    --z-overlay: 10;
+    --z-nav: 100;
+    --z-modal: 200;
+    --z-intro: 1000;
+}
+
+/* ─── Base Reset ─── */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scrollbar-width: thin;
+    scrollbar-color: var(--metal-altar-gold) var(--bg-pitch-black);
+}
+
+body {
+    font-family: var(--font-body);
+    font-size: var(--text-body);
+    line-height: var(--lh-body);
+    color: var(--earth-warm-cream);
+    background-color: var(--bg-pitch-black);
+    overflow-x: hidden;
+    min-height: 100vh;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bg-pitch-black);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--metal-altar-gold);
+    border-radius: 0;
+}
+
+/* ─── Typography Base Styles ─── */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--font-hero);
+    font-weight: 700;
+    line-height: var(--lh-heading);
+    letter-spacing: var(--ls-tight);
+    color: var(--text-celestial-white);
+}
+
+h1 {
+    font-size: var(--text-h1);
+    font-weight: 900;
+}
+
+h2 {
+    font-size: var(--text-h2);
+}
+
+h3 {
+    font-size: var(--text-h3);
+    font-family: var(--font-section);
+}
+
+p {
+    font-family: var(--font-body);
+    font-size: var(--text-body);
+    line-height: var(--lh-body);
+    color: var(--earth-warm-cream);
+}
+
+a {
+    color: var(--metal-altar-gold);
+    text-decoration: none;
+    transition: color var(--duration-fast) var(--ease-reveal);
+}
+
+a:hover {
+    color: var(--electric-neon-pink);
+}
+
+/* ─── Utility Classes ─── */
+.text-neon {
+    color: var(--electric-neon-pink);
+}
+
+.text-gold {
+    color: var(--metal-altar-gold);
+}
+
+.text-cream {
+    color: var(--earth-warm-cream);
+}
+
+.text-sage {
+    color: var(--earth-sage);
+}
+
+.text-plum {
+    color: var(--bg-cathedral-plum);
+}
+
+.font-hero {
+    font-family: var(--font-hero);
+}
+
+.font-section {
+    font-family: var(--font-section);
+}
+
+.font-body {
+    font-family: var(--font-body);
+}
+
+.font-mono {
+    font-family: var(--font-mono);
+}
+
+.ls-wide {
+    letter-spacing: var(--ls-wide);
+}
+
+.ls-ultra {
+    letter-spacing: var(--ls-ultra);
+}
+
+.uppercase {
+    text-transform: uppercase;
+}
+
+/* ─── Selection Style ─── */
+::selection {
+    background: var(--electric-neon-pink);
+    color: var(--bg-pitch-black);
+}

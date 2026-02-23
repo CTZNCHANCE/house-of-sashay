@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>House of Sashay — All Things Fabulous</title>
+    <meta name="description"
+        content="House of Sashay is a lifestyle ecosystem rooted in fabulousness, ritual, and conscious curation. Enter the house to commune, discover, and connect." />
+    <meta name="theme-color" content="#0A0A0A" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="House of Sashay — All Things Fabulous" />
+    <meta property="og:description"
+        content="A lifestyle ecosystem rooted in fabulousness, ritual, and conscious curation." />
+    <meta property="og:type" content="website" />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="/styles/design-system.css" />
+    <link rel="stylesheet" href="/styles/animations.css" />
+    <link rel="stylesheet" href="/styles/components.css" />
+    <link rel="stylesheet" href="/styles/rooms.css" />
+    <link rel="stylesheet" href="/styles/layout.css" />
+</head>
+
+<body>
+
+    <!-- ═══════════════════════════════════════════
+       INTRO: Entering the House
+       ═══════════════════════════════════════════ -->
+    <div id="intro-overlay" class="intro-overlay">
+        <div class="intro-overlay__door intro-overlay__door--left"></div>
+        <div class="intro-overlay__door intro-overlay__door--right"></div>
+        <div class="intro-overlay__content">
+            <div class="intro-overlay__brand">
+                <span class="intro-overlay__house">HOUSE OF</span>
+                <span class="intro-overlay__sashay">SASHAY</span>
+            </div>
+            <p class="intro-overlay__tagline">All Things Fabulous</p>
+        </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════
+       LEFT NAV: Room Directory
+       ═══════════════════════════════════════════ -->
+    <nav id="room-nav" class="room-nav" aria-label="Room Navigation">
+        <div class="room-nav__brand">HOS</div>
+        <ul class="room-nav__list" id="room-nav-list">
+            <!-- Populated by JS -->
+        </ul>
+        <div class="room-nav__footer">
+            <button class="room-nav__toggle" id="nav-toggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ═══════════════════════════════════════════
+       MAIN CONTENT
+       ═══════════════════════════════════════════ -->
+    <main id="main-content" class="main-content">
+
+        <!-- ──── HERO: The Front Door ──── -->
+        <section id="hero" class="section-hero hero">
+            <div class="hero__bg parallax-bg">
+                <div class="hero__painting">
+                    <img src="/images/hero-painting.png" alt="" class="hero__painting-img" />
+                </div>
+                <div class="hero__vignette"></div>
+            </div>
+
+            <div class="hero__content section-hero__content">
+                <div class="hero__title-wrap">
+                    <h1 class="hero__title">
+                        <span class="hero__title-line hero__title-line--house">House of</span>
+                        <span class="hero__title-line hero__title-line--sashay neon-text">Sashay</span>
+                    </h1>
+                </div>
+                <p class="hero__tagline">All Things Fabulous</p>
+                <div class="hero__rule gold-rule"></div>
+                <p class="hero__statement">
+                    A lifestyle ecosystem rooted in fabulousness, ritual, and conscious curation.
+                    You're not just visiting — you're entering the house.
+                </p>
+                <div class="hero__cta">
+                    <a href="#rooms" class="btn btn--gold-fill">Enter the House</a>
+                    <a href="#the-store" class="btn">Visit the Store</a>
+                </div>
+            </div>
+
+            <div class="hero__scroll-hint" id="scroll-hint">
+                <span>Scroll to explore</span>
+                <div class="hero__scroll-arrow"></div>
+            </div>
+        </section>
+
+        <!-- ──── ROOMS OVERVIEW GRID ──── -->
+        <section id="rooms" class="rooms-overview">
+            <div class="rooms-overview__header">
+                <span class="rooms-overview__label font-mono ls-ultra uppercase text-gold">The Rooms</span>
+                <h2 class="rooms-overview__title">Welcome to the House</h2>
+                <p class="rooms-overview__desc">
+                    Each room is a world. A mood. A conversation. Explore the chambers
+                    that make up who we are — from the Kitchen to the Ballroom and everything in between.
+                </p>
+            </div>
+            <div class="rooms-overview__grid" id="rooms-grid">
+                <!-- Room cards populated by JS -->
+            </div>
+        </section>
+
+        <!-- ──── ROOM SECTIONS ──── -->
+        <div id="room-sections">
+            <!-- Individual room sections injected by JS -->
+        </div>
+
+        <!-- ──── BRAND QUOTE ──── -->
+        <section class="quote-section">
+            <blockquote class="pull-quote">
+                You're not just shopping. You're coming to the house to share and commune
+                and find and link with people and tell stories and see art.
+            </blockquote>
+        </section>
+
+        <!-- ──── FOOTER ──── -->
+        <footer class="site-footer">
+            <div class="site-footer__inner">
+                <div class="site-footer__brand">
+                    <span class="site-footer__name font-hero">House of Sashay</span>
+                    <span class="site-footer__tagline font-section text-gold">All Things Fabulous</span>
+                </div>
+                <div class="site-footer__links">
+                    <div class="site-footer__col">
+                        <h4 class="site-footer__heading">The House</h4>
+                        <ul id="footer-room-links">
+                            <!-- Populated by JS -->
+                        </ul>
+                    </div>
+                    <div class="site-footer__col">
+                        <h4 class="site-footer__heading">Connect</h4>
+                        <ul>
+                            <li><a href="#">Instagram</a></li>
+                            <li><a href="#">YouTube</a></li>
+                            <li><a href="#">TikTok</a></li>
+                            <li><a href="#">Community</a></li>
+                        </ul>
+                    </div>
+                    <div class="site-footer__col">
+                        <h4 class="site-footer__heading">About</h4>
+                        <ul>
+                            <li><a href="#">Our Story</a></li>
+                            <li><a href="#">Curation Standards</a></li>
+                            <li><a href="#">Mother Trucker</a></li>
+                            <li><a href="#">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <hr class="gold-rule" />
+                <div class="site-footer__bottom">
+                    <p class="text-small">&copy; 2026 House of Sashay — Isashay LLC. All rights reserved.</p>
+                    <p class="text-small text-gold font-mono ls-wide">CTZN × TITAT Studios</p>
+                </div>
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- Scripts -->
+    <script type="module" src="/js/main.js"></script>
+</body>
+
+</html>
